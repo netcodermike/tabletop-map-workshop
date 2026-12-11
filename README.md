@@ -13,6 +13,7 @@ First-release learning implementation, with explicit scope below. This is one in
 - 30×20 terrain grid
 - Paint and bounded flood fill
 - Named tokens and removal
+- Undo and redo, with a tile-grid toggle for PNG export
 - Browser save, JSON, and PNG
 
 ## Requirements
@@ -32,7 +33,7 @@ Commands run from the repository root. Lines marked for a particular operating s
 
 ## Example workflow
 
-Paint a wall barrier, flood-fill one side with water, add/remove a token, undo, save, and export/import JSON. Export PNG and inspect tile/token placement.
+Drag to paint a continuous wall barrier and flood-fill one side with water. Choose the Token tool, enter a label, then select a tile. Undo or redo full strokes or token edits. Save the map or export JSON for later editing. Turn off **Tile grid** before exporting PNG for a clean map.
 
 ## Architecture, configuration, and data
 
